@@ -1,5 +1,6 @@
 # macOS
 .DS_Store
+quellen/
 
 # original ground texture (superseded by TerrainGenerator + wiese.jpg/felswand.jpg;
 # the derived flag_g.jpg has been deleted, only this source file is ignored here)
